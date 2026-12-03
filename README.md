@@ -1,4 +1,4 @@
-# 🩺 Jarvis: AI Health Chatbot by Bimar Health AI
+# 🩺 Jarvis: AI Health Chatbot
 
 🚀 **Live App:** [jarvis-ai-health-chatbot.onrender.com](https://jarvis-ai-health-chatbot.onrender.com)
 
